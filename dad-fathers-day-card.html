@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>برای بهترین بابای دنیا</title>
+<style>
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; display:grid; place-items:center; padding:24px;
+    color:#f8e7b0; font-family:Tahoma,Arial,sans-serif;
+    background:radial-gradient(ellipse at top,#382b12 0%,#15120c 42%,#070707 100%);
+  }
+  .card{
+    width:min(100%,560px); text-align:center; padding:36px 25px;
+    border:1px solid #b9903d; border-radius:24px;
+    background:linear-gradient(145deg,rgba(35,29,17,.96),rgba(8,8,8,.97));
+    box-shadow:0 0 35px rgba(205,160,65,.16),inset 0 0 22px rgba(205,160,65,.06);
+  }
+  .ornament{color:#d8b45d;font-size:25px;letter-spacing:8px;margin-bottom:15px}
+  h1{font-size:clamp(25px,6vw,36px);color:#e8c66e;margin:8px 0 12px}
+  .subtitle{color:#d7c18e;line-height:2;margin:0 0 25px}
+  button{
+    border:1px solid #f0d17a;border-radius:999px;padding:14px 25px;
+    color:#17120a;background:linear-gradient(135deg,#f5dc91,#b98a31);
+    font-size:16px;font-weight:bold;cursor:pointer;
+  }
+  #message{display:none;text-align:right;line-height:2.35;font-size:16px;margin-top:27px;color:#f5e8c6}
+  #message p{margin:0 0 14px}
+  .sign{text-align:center;color:#e6c46c;margin-top:22px;font-weight:bold}
+  .heart{color:#e9b9ae}
+  footer{margin-top:24px;color:#a78a4c;font-size:12px}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="ornament">✦ ✧ ✦</div>
+  <h1>برای بهترین بابای دنیا</h1>
+  <p class="subtitle">یک پیام کوچک، از ته قلب دخترت ❤️</p>
+  <button id="openBtn" type="button">پیامت رو ببین بابا</button>
+  <section id="message" aria-live="polite">
+    <p>سلام بابا ❤️</p>
+    <p>امروز روز پدره و خواستم این روز قشنگ رو بهت تبریک بگم.</p>
+    <p>تو اولین مرد زندگی منی که همیشه دوستش داشتم و تا همیشه دوستش خواهم داشت.</p>
+    <p>ممنونم بابت تمام زحمت‌هایی که برام کشیدی و تمام تلاش‌هایی که کردی تا من خوشحال باشم.</p>
+    <p>آرزو می‌کنم تمام خستگی‌هات با لبخند و آرامش جایگزین بشه و همیشه دلت شاد و تنت سالم باشه.</p>
+    <p>دوستت دارم بابا و به داشتن تو افتخار می‌کنم.</p>
+    <p>ممنونم که هستی. :) <span class="heart">❤️‍🩹</span></p>
+    <div class="sign">با عشق، دخترت</div>
+  </section>
+  <footer>با عشق برای روز پدر ✨</footer>
+</main>
+<script>
+document.getElementById('openBtn').addEventListener('click',function(){
+  document.getElementById('message').style.display='block';
+  this.style.display='none';
+});
+</script>
+</body>
+</html>
